@@ -402,3 +402,5 @@ a{color:inherit}
 .tfa-figure>a{background:#fff;padding:clamp(6px,1vw,14px)}
 /* Contrast: eyebrows on ink surfaces use the bright coral (6.3:1); deep coral is for light surfaces. */
 .focus-result .eyeline{color:var(--coral)}
+/* Readability: keep running text near 70 characters per line. */
+.journey-role-history article p,.journey-role-history .section-head p{max-width:62ch}
