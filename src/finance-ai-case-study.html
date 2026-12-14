@@ -16,7 +16,7 @@
       --fin-amber-soft: #fff0d7;
       --fin-red: #dd4f6f;
       --fin-red-soft: #fde7ed;
-      --fin-coral: #f26c4f;
+      --fin-coral: #f26c4f; --fin-coral-text:#b8432c;
       width: 100%;
       overflow: hidden;
       color: var(--fin-ink);
@@ -35,7 +35,7 @@
     #finance-ai-case-study .fin-back{display:inline-block;margin-bottom:30px;padding-bottom:5px;border-bottom:1px solid var(--fin-coral);color:var(--fin-ink);font-size:12px;font-weight:800;text-decoration:none;text-transform:uppercase;letter-spacing:.07em}
     #finance-ai-case-study .fin-evidence-note{margin:25px 0 0;padding:18px 22px;border-left:5px solid var(--fin-coral);background:#f3f0eb;color:var(--fin-ink);font-size:14px;line-height:1.6}
     #finance-ai-case-study .fin-evidence-note a{color:inherit;text-decoration-color:var(--fin-coral);text-underline-offset:3px}
-    #finance-ai-case-study .fin-eyebrow { margin-bottom: 12px; color: var(--fin-coral); font-family:"IBM Plex Mono",monospace; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    #finance-ai-case-study .fin-eyebrow { margin-bottom: 12px; color:var(--fin-coral-text); font-family:"IBM Plex Mono",monospace; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
     #finance-ai-case-study .fin-hero { display: grid; grid-template-columns: 1.4fr .8fr; gap: 60px; align-items: end; padding-bottom: 44px; border-bottom: 1px solid var(--fin-line); }
     #finance-ai-case-study .fin-hero h1 { max-width: 760px; margin-bottom: 20px; font-size: clamp(40px, 6vw, 72px); line-height: .98; letter-spacing: -.055em; }
     #finance-ai-case-study .fin-hero-copy { max-width: 650px; margin-bottom: 0; color: var(--fin-muted); font-size: 16px; line-height: 1.65; }
@@ -62,7 +62,7 @@
     }
     #finance-ai-case-study .fin-node { position: relative; z-index: 1; min-height: 150px; padding: 18px; border: 1px solid #cfccd6; border-radius: 14px; background: var(--fin-white); box-shadow: 0 8px 22px rgba(35, 29, 53, .08); }
     #finance-ai-case-study .fin-node:not(:last-child)::after { content: "→"; position: absolute; top: 50%; right: -24px; color: var(--fin-violet); font-size: 24px; font-weight: 800; transform: translateY(-50%); }
-    #finance-ai-case-study .fin-node-top { display: flex; gap: 9px; align-items: center; margin-bottom: 19px; color: var(--node-color); font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    #finance-ai-case-study .fin-node-top { display: flex; gap: 9px; align-items: center; margin-bottom: 19px; color: var(--node-color); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
     #finance-ai-case-study .fin-node-icon { display: grid; width: 32px; height: 32px; place-items: center; border-radius: 9px; color: #fff; background: var(--node-color); font-size: 12px; }
     #finance-ai-case-study .fin-node strong { display: block; margin-bottom: 8px; font-size: 16px; line-height: 1.25; }
     #finance-ai-case-study .fin-node p { margin-bottom: 0; color: var(--fin-muted); font-size: 12px; line-height: 1.5; }
@@ -76,7 +76,7 @@
     #finance-ai-case-study .fin-factor-top { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin-bottom: 10px; }
     #finance-ai-case-study .fin-factor-top strong { font-size: 12px; }
     #finance-ai-case-study .fin-factor-top span { color: var(--fin-violet); font-size: 18px; font-weight: 900; }
-    #finance-ai-case-study .fin-factor p { min-height: 46px; margin-bottom: 12px; color: var(--fin-muted); font-size: 10px; line-height: 1.45; }
+    #finance-ai-case-study .fin-factor p { min-height: 46px; margin-bottom: 12px; color: var(--fin-muted); font-size: 11px; line-height: 1.45; }
     #finance-ai-case-study .fin-factor-meter { height: 6px; overflow: hidden; border-radius: 99px; background: #ddd9e4; }
     #finance-ai-case-study .fin-factor-meter::before { content: ""; display: block; width: var(--weight); height: 100%; border-radius: inherit; background: var(--fin-violet); }
     #finance-ai-case-study .fin-hard-stops { display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: start; margin-top: 14px; padding: 15px 17px; border-radius: 10px; color: #6d1730; background: var(--fin-red-soft); }
@@ -104,14 +104,14 @@
     #finance-ai-case-study .fin-tester input[type="range"] { width: 100%; accent-color: var(--fin-violet); }
     #finance-ai-case-study .fin-tester input[type="number"] { width: 100%; min-height: 44px; padding: 9px 11px; border: 1px solid var(--fin-line); border-radius: 8px; color: var(--fin-ink); background: #fff; font: inherit; font-size: 14px; }
     #finance-ai-case-study .fin-tester-result { min-width: 178px; padding-left: 22px; border-left: 1px solid var(--fin-line); }
-    #finance-ai-case-study .fin-tester-result span { display: block; margin-bottom: 4px; color: var(--fin-muted); font-size: 9px; font-weight: 800; text-transform: uppercase; letter-spacing: .09em; }
+    #finance-ai-case-study .fin-tester-result span { display: block; margin-bottom: 4px; color: var(--fin-muted); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .09em; }
     #finance-ai-case-study .fin-tester-result strong { font-size: 15px; }
     #finance-ai-case-study .fin-tester-result p { max-width: 260px; margin: 7px 0 0; color: var(--fin-muted); font-size: 11px; line-height: 1.45; }
     #finance-ai-case-study .fin-policy-note { margin: 12px 0 0; color: #cdc9d3; font-size: 11px; line-height: 1.5; }
 
     #finance-ai-case-study .fin-wireframe-grid { display: grid; grid-template-columns: .7fr 1.3fr; gap: 26px; align-items: stretch; }
     #finance-ai-case-study .fin-board { padding: 22px; border: 1px solid var(--fin-line); border-radius: 18px; background: var(--fin-white); }
-    #finance-ai-case-study .fin-board-label { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 18px; color: var(--fin-muted); font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .09em; }
+    #finance-ai-case-study .fin-board-label { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 18px; color: var(--fin-muted); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .09em; }
     #finance-ai-case-study .fin-board-label span:last-child { color: var(--fin-violet); }
 
     #finance-ai-case-study .fin-phone { width: min(250px, 100%); margin: 0 auto; padding: 9px; border: 2px solid #b9b6c1; border-radius: 30px; background: #e6e4e9; }
