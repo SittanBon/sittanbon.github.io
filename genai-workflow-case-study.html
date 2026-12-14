@@ -429,7 +429,12 @@
       #genai-workflow-case-study .gw-loop-arrow { transform: rotate(90deg); }
       #genai-workflow-case-study summary { grid-template-columns: 40px 1fr auto; padding: 13px; }
     }
-  </style>
+  
+    /* Readability: calmer headline size and ~70-character lines for running text */
+    #genai-workflow-case-study h1 { font-size: clamp(36px, 4.6vw, 56px); line-height: 1.02; max-width: 17em; }
+    #genai-workflow-case-study .gw-lead { max-width: 62ch; }
+    #genai-workflow-case-study p { max-width: 70ch; }
+</style>
 </head>
 <body>
   <a class="site-skip" href="#main-content">Skip to content</a>

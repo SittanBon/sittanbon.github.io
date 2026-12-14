@@ -190,7 +190,13 @@
       #finance-ai-case-study .fin-window { min-height: auto; }
     }
     @media (max-width: 560px) { #finance-ai-case-study .fin-tester-controls { grid-template-columns: 1fr; } }
-  </style>
+  
+    /* Readability: calmer headline size and ~70-character lines for running text */
+    #finance-ai-case-study .fin-hero h1 { font-size: clamp(36px, 4.6vw, 56px); line-height: 1.02; max-width: 17em; }
+    #finance-ai-case-study .fin-hero-copy { max-width: 62ch; }
+    #finance-ai-case-study p { max-width: 70ch; }
+    #finance-ai-case-study .fin-note { max-width: 88ch; }
+</style>
 
   <main class="fin-shell">
     <nav class="site-case-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="ai-product-solutions.html">AI &amp; Product Solutions</a><span>/</span><b>Finance AI pilot</b></nav>
